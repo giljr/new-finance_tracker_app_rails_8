@@ -25,7 +25,15 @@ The UI is built using Bootstrap 5 via CDN, making the setup lightweight and easy
 
 This project was inspired by and updated from the original article:
 
-[New Finance Tracker — Rails App (FinanceAppSeries — Episode 1)](https://medium.com/jungletronics/new-finance-tracker-rails-app-c9dae81033a2)
+### New Finance Tracker (Reviewed)
+
+Episode 1 [Build a Rails app with Bootstrap 5 via CDN, without Sprockets, Webpacker, Yarn, or npm)](https://medium.com/jungletronics/new-finance-tracker-rails-app-c9dae81033a2)
+
+Episode 2 [Building and Enhancing The Finance Tracker Rails App](https://medium.com/jungletronics/new-finance-tracker-rails-app-99ad85b5f721)
+
+Episode 3 [Exploring the Currency Exchange API](https://medium.com/jungletronics/new-finance-tracker-rails-app-d423bce93828)
+  
+Episode 4 [Docker Intro](https://medium.com/jungletronics/docker-intro-1c73f32db840)
 
 The purpose of this update is to modernize and renew the instructions, ensuring compatibility with the latest Rails and Ruby versions.
 
